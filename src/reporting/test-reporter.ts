@@ -84,6 +84,358 @@ export class TestReporter extends BaseReporter {
             timestamp: new Date().toISOString()
         };
         this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
+    }
+
+    /**
+     * Amazon Shopping Test
+     */
+    async amazonShoppingTest(): Promise<void> {
+        this.ui.navigateTo('https://www.amazon.com');
+        await this.page.waitForLoadState();
+        this.ui.enterSearchTerm('Wireless Mouse');
+        this.ui.clickSearchButton();
+        this.ui.selectFirstNonSponsoredProduct();
+        this.ui.clickAddToCart();
+        this.ui.openCart();
+        this.ui.verifyProductInCart('Wireless Mouse', 1);
+    }
+        const errorData = {
+            name: error.name,
+            message: error.message,
+            stack: error.stack,
+            timestamp: new Date().toISOString()
+        };
+        this.addJSONData('Error Details', errorData);
         this.allureReporter.addErrorDetails(error);
     }
 
